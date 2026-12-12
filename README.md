@@ -2,6 +2,10 @@
 
 📡 Implementation of Go-Back-N Protocol – Selective Repeat
 
+**Name : Nancy Caroleine P R**
+
+**Reg No : 212223060181**
+
 🎯 Aim
 
 To write and execute a program for the Go-Back-N protocol using the Selective Repeat technique.
